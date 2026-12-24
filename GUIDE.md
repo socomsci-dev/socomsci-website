@@ -4,13 +4,14 @@ This guide maps every page, component, JSON file, TypeScript interface, and back
 
 ---
 
-## Prerequisites
-Make sure you have the following installed before cloning the repository:
+## Tech Stack & Prerequisites
+Make sure you have the following installed (and note the core frontend stack) before cloning the repository:
 
 1. **Node.js (v20 LTS or newer)** — Includes `npm` to install dependencies and run the dev server ([nodejs.org](https://nodejs.org/)).
 2. **Git** — Required for cloning the repo and managing branches ([git-scm.com](https://git-scm.com/downloads)).
 3. **GitHub Access** — Make sure your account has been added to the `socomsci-dev` organization.
-4. **Vercel CLI *(Backend Devs Only)*** — Needed to test `/api` endpoints locally alongside the frontend:
+4. **React + Tailwind CSS *(Core Frontend Stack)*** — Installed automatically via `npm install`, no separate manual setup needed. We use **React** (with TypeScript & Vite) for UI and **Tailwind CSS** for styling, with our live theme tokens pre-configured in the repo.
+5. **Vercel CLI *(Backend Devs Only)*** — Needed to test `/api` endpoints locally alongside the frontend:
    ```bash
    npm install -g vercel
    ```
@@ -68,6 +69,15 @@ cp .env.example .env
 
 ---
 
+## 🎨 Design System & Tailwind Config
+
+All brand colors, fonts, spacing, and theme tokens are configured live in **`tailwind.config.js`** *(and/or `src/index.css` if using Tailwind v4)*.
+
+- **Use the configured Tailwind classes directly** instead of hardcoding hex codes or arbitrary pixel values so all components and pages stay consistent with the Figma handoff.
+- Check with `Neil` or `Chloe` before modifying any shared theme tokens.
+
+---
+
 ## 📁 Folder Structure
 
 ```text
@@ -83,7 +93,8 @@ socomsci-website/
 │   └── index.css         # Tailwind CSS entry & theme tokens
 ├── .env.example          # Template of required environment variables
 ├── GUIDE.md              # This developer & folder guide
-└── package.json          # Shared dependencies & scripts
+├── package.json          # Shared dependencies & scripts (React, Tailwind, etc.)
+└── tailwind.config.js    # Live Tailwind CSS & brand design system config
 ```
 
 ---
@@ -96,7 +107,7 @@ socomsci-website/
 
 - **`Home.tsx`** *(Assigned: Butch; Steph for partner logo grid which Butch will drop in the Home section)* — Dynamic Hero section with `.lottie` mascot, tagline and description, quick stats (`30 Years of Service`, Active Members, Alumni), Primary & Secondary CTAs, **"Become a Member" section** (toggleable Google Form button driven by `siteConfig.json`), Featured Highlights spotlight, and categorized Partner Logo Grid (Steph).
 - **`About.tsx`** *(Assigned: Steph)* — Organization summary, Vision, Mission, Core Values.
-- **`Community.tsx`** *(Assigned: Andrea)* — Tabbed view for Officers (Triumvirate, VPs, Board Members), Advisers, and Alumni testimonies, plus member gallery pics (kickoff & *akwe* highlights). 
+- **`Community.tsx`** *(Assigned: Andrea)* — Tabbed view for Officers (Triumvirate, VPs, Board Members), Advisers, and Alumni testimonies, plus member gallery pics (kickoff & *akwe* highlights).
 - **`OurWork.tsx`** *(Assigned: Paul)* — Filterable/sortable showcase grouped by year covering Tech Week, Seminars & Workshops, Competitions, and Projects (with "Coming Soon" mascot empty state). Each `<EventCard>` Register button links directly to the event's external Google Form (`target="_blank" rel="noopener noreferrer"`). *(Search bar and Tag filter are deferred for v1.)*
 - **`Contact.tsx`** *(Assigned: Sophia)* — Contact form with Turnstile CAPTCHA, official email, UP Manila address, and social media links.
 
