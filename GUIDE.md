@@ -24,7 +24,7 @@ Make sure you have the following installed (and note the core frontend stack) be
 Open your terminal in VS Code (`Ctrl + ~`) and run:
 
 ```bash
-git clone [https://github.com/socomsci-dev/socomsci-website.git](https://github.com/socomsci-dev/socomsci-website.git)
+git clone https://github.com/socomsci-dev/socomsci-website.git
 cd socomsci-website
 npm install
 ```
