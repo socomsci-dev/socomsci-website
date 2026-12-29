@@ -1,122 +1,57 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useEffect } from "react";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import "./App.css";
 
-function App() {
-  const [count, setCount] = useState(0)
+// Global Layout Components (uncomment as PRs are merged into staging)
+// import Navbar from "./components/Navbar";       // #6
+// import Footer from "./components/Footer";       // #6
 
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+// Pages (uncomment as PRs are merged into staging)
+// import Home from "./pages/Home";                // #9  (Hero, Stats, Become a Member, Partners)
+// import About from "./pages/About";              // #12 (Summary, Mission, Vision, Core Value)
+// import Community from "./pages/Community";      // #11 (Tabs: Officers, Advisers, Alumni)
+// import OurWork from "./pages/OurWork";          // #13 (Tabs: Tech Week, Seminars & Workshops, Competitions, Projects)
+// import Contact from "./pages/Contact";          // #10 (Mascot, Socials, Form, UP Manila Address)
 
-      <div className="ticks"></div>
+// Scrolls to the top whenever the route changes
+function ScrollToTop() {
+  const { pathname } = useLocation();
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+  return null;
 }
 
-export default App
+function App() {
+  return (
+    <BrowserRouter>
+      <ScrollToTop />
+
+      {/* Outer shell: adjust for responsive layout across mobile, tablet, and desktop views; keeps Footer at the bottom */}
+      {/* Steph will adjust this. */}
+      <div className="min-h-screen flex flex-col">
+        {/* Uncomment once Navbar PR is merged */}
+        {/* <Navbar /> */}
+
+        <main className="flex-1">
+          <Routes>
+            {/* Replace null with the actual page components once PRs are merged */}
+            <Route path="/" element={null} />            {/* -> <Home /> */}
+            <Route path="/about" element={null} />       {/* -> <About /> */}
+            <Route path="/community" element={null} />   {/* -> <Community /> */}
+            <Route path="/our-work" element={null} />    {/* -> <OurWork /> */}
+            <Route path="/contact" element={null} />     {/* -> <Contact /> */}
+            <Route path="*" element={null} />            {/* -> 404 Not Found component */}
+          </Routes>
+        </main>
+
+        {/* Uncomment once Footer PR is merged */}
+        {/* <Footer /> */}
+      </div>
+    </BrowserRouter>
+  );
+}
+
+export default App;
