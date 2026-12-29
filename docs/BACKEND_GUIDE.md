@@ -2,7 +2,7 @@
 
 This guide covers the backend architecture, security setup, environment variables, local testing, and deployment workflow for `upsocomsci.org`, which is focused strictly on the `api/contact.ts` endpoint, request security, and Vercel/Porkbun hosting.
 
-NOTE: Please read first GUIDE.md it covers the overall file structure of the website and many more. This guide will only focus on Backend.
+**NOTE**: Please read first GUIDE.md it covers the overall file structure of the website and many more. This guide will only focus on Backend.
 
 ---
 
@@ -52,8 +52,12 @@ Error 429 `Too Many Requests`: It hit the rate limit
 4. Zod validation — rejects invalid submission before calling Resend.
 
 5. Resend email dispatch — sends the formatted message to upsocomsci.mla@gmail.com
+- `from`: UP SoComSci <no-reply@upsocomsci.org> (verified in Resend via Porkbun DNS; no real inbox needed (no need to create one or pay for email hosting for no-reply). Use onboarding@resend.dev during local testing).
+**NOTE**: Resend only allows you to send emails to the email address tied to your Resend account (so if your Resend account uses your personal Gmail, set `CONTACT_TO_EMAIL` to your personal Gmail while testing locally).
+- `to`: Official org email (`CONTACT_TO_EMAIL` env var) refer to .env.template
+- `replyTo`: The submitter's email from the form so officers can reply directly.
 
-NOTE: Technically, `CORS` isn't required in production because both the frontend and api/contact.ts are served under the same domain/origin ([https://upsocomsci.org](https://upsocomsci.org)), so browsers allow those requests automatically. We still include an explicit CORS allowlist to support local development (Vite -> npm run dev -> http://localhost:5173) and to keep the backend ready for future changes (such as a separate frontend domain or staging subdomain).
+**NOTE**: Technically, `CORS` isn't required in production because both the frontend and api/contact.ts are served under the same domain/origin ([https://upsocomsci.org](https://upsocomsci.org)), so browsers allow those requests automatically. We still include an explicit CORS allowlist to support local development (Vite -> npm run dev -> http://localhost:5173) and to keep the backend ready for future changes (such as a separate frontend domain or staging subdomain).
 
 ---
 
@@ -61,7 +65,7 @@ NOTE: Technically, `CORS` isn't required in production because both the frontend
 
 Based on GUIDE.md you need to copy `.env.example` instead it will be changed to `.env.template` since this .env file is the template for the variable keys.
 
-NOTE: Ask the project manager or BE lead for your local key for testing. In addition, check from time to ti`me if the template changed.
+**NOTE**: Ask the project manager or BE lead for your local key for testing. In addition, check from time to time if the template changed.
 
 ---
 
