@@ -1,0 +1,92 @@
+{
+    "triumvirate": [
+        {
+            "name": "Myles Dominique Punzal",
+            "role": "Chief Executive Officer",
+            "linkedinUrl":"https://www.linkedin.com/in/mylespunzal/", 
+            "photo": "/photos/officers/ceo.webp"
+        },
+        {
+            "name": "Kevin Matthew Mendoza",
+            "role": "Executive Vice President",
+            "linkedinUrl":"https://www.linkedin.com/in/kevin-matthew-mendoza-2a57082b2/", 
+            "photo": "/photos/officers/evp.webp"
+        },
+        {
+            "name": "Justine Lea Cabangbang",
+            "role": "Executive Secretary",
+            "linkedinUrl":"https://www.linkedin.com/in/leacabangbang/", 
+            "photo": "/photos/officers/exec-sec.webp"
+        }
+    ],
+    "vicePresidents": [
+        {
+            "name": "John Andrew Lim",
+            "role": "Vice President for Logistics and Career Development",
+            "linkedinUrl":"https://www.linkedin.com/in/john-andrew-lim-2b7383364/", 
+            "photo": "/photos/officers/vp-logis.webp"
+        },
+        {
+            "name": "Reese Chloe Santiago",
+            "role": "Vice President for Projects",
+            "linkedinUrl":"https://www.linkedin.com/in/reese-chloe-s/", 
+            "photo": "/photos/officers/vp-proj.webp"
+        },
+        {
+            "name": "Samantha Nicole Bracamonte",
+            "role": "Vice President for Finance and Marketing",
+            "linkedinUrl":"https://www.linkedin.com/in/snrbracamonte/", 
+            "photo": "/photos/officers/vp-finmar.webp"
+        },
+        {
+            "name": "Maxynne Castro",
+            "role": "Vice President for External Relations",
+            "linkedinUrl":"https://www.linkedin.com/in/maxynne-castro-6968a5332/", 
+            "photo": "/photos/officers/vp-exrel.webp"
+        },
+        {
+            "name": "Neil Ivan Cajipe",
+            "role": "Vice President for Visuals",
+            "linkedinUrl":"https://www.linkedin.com/in/neilcajipe/", 
+            "photo": "/photos/officers/vp-visuals.webp"
+        },
+        {
+            "name": "Alane Niña Beatrix Miquela",
+            "role": "Vice President for Members",
+            "linkedinUrl":"https://www.linkedin.com/in/alane-ni%C3%B1a-beatrix-miquela-05b0b241a/", 
+            "photo": "/photos/officers/vp-members.webp"
+        }
+    ],
+    "boardMembers": [
+        {
+            "name": "Hans Xavier Lao",
+            "role": "Board Member for Logistics and Career Development",
+            "linkedinUrl":"https://www.linkedin.com/in/hans-xavier-lao-b23b313a1/", 
+            "photo": "/photos/officers/bm-logis.webp"
+        },
+        {
+            "name": "Philip Rafael Ignacio",
+            "role": "Board Member for Projects",
+            "linkedinUrl":"https://www.linkedin.com/in/philip-rafael-s-ignacio-1a26a636b/", 
+            "photo": "/photos/officers/bm-proj.webp"
+        },
+        {
+            "name": "Alexia Nicole Lynne Dalusong",
+            "role": "Board Member for Finance and Marketing",
+            "linkedinUrl":"https://www.linkedin.com/in/alexia-nicole-lynne-dalusong/", 
+            "photo": "/photos/officers/bm-finmar.webp"
+        },
+        {
+            "name": "Stephany Chan",
+            "role": "Board Member for External Relations",
+            "linkedinUrl":"https://www.linkedin.com/in/stephany-chan-66a3a53a3/", 
+            "photo": "/photos/officers/bm-exrel.webp"
+        },
+        {
+            "name": "Johanna Joy Repomanta",
+            "role": "Board Member for Visuals",
+            "linkedinUrl":"https://www.linkedin.com/in/johanna-joy-repomanta-b224312a3/", 
+            "photo": "/photos/officers/bm-visuals.webp"
+        }
+    ]
+}
