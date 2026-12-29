@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 
 // Global Layout Components (uncomment as PRs are merged into staging)
-// import Navbar from "./components/Navbar";       // #6
+import Navbar from "./components/Navbar";
 // import Footer from "./components/Footer";       // #6
 
 // Pages (uncomment as PRs are merged into staging)
@@ -32,8 +32,7 @@ function App() {
       {/* Outer shell: adjust for responsive layout across mobile, tablet, and desktop views; keeps Footer at the bottom */}
       {/* Steph will adjust this. */}
       <div className="min-h-screen flex flex-col">
-        {/* Uncomment once Navbar PR is merged */}
-        {/* <Navbar /> */}
+        <Navbar />
 
         <main className="flex-1">
           <Routes>
