@@ -4,7 +4,7 @@ import EmailIcon from "../assets/Home/ui-icon-email.svg";
 import FacebookIcon from "../assets/Home/ui-icon-facebook.svg";
 import InstagramIcon from "../assets/Home/ui-icon-instagram.svg";
 import LinkedInIcon from "../assets/Home/ui-icon-linkedin.svg";
-import greenGradient from "../assets/Home/green-gradient.svg"
+import greenGradient from "../assets/About Us/green-gradient.svg"
 
 type LinkItem = {
     id: number;
