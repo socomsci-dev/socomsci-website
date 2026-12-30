@@ -4,10 +4,11 @@ import EmailIcon from "../assets/Home/ui-icon-email.svg";
 import FacebookIcon from "../assets/Home/ui-icon-facebook.svg";
 import InstagramIcon from "../assets/Home/ui-icon-instagram.svg";
 import LinkedInIcon from "../assets/Home/ui-icon-linkedin.svg";
+import greenGradient from "../assets/Home/green-gradient.svg"
 
 type LinkItem = {
     id: number;
-    label: string,
+    label: string;
     name: string;
     url: string;
     icon: string;
@@ -24,10 +25,10 @@ const Links: LinkItem[] = [
 
 export default function Footer() {
     return(
-        <footer className="w-full px-6 pt-8 pb-16 text-text-primary">
-            <div className="mx-auto flex max-w-5xl flex-col gap-4 rounded-xl bg-linear-to-b from-surface-default from-60% to-brand-accent
-                px-6 py-4 shadow-lg md:flex-row md:items-center md:from-40% lg:gap-8 lg:px-8"
-            >
+        <footer className="w-full bg-cover bg-bottom bg-no-repeat text-text-primary"
+            style={{ backgroundImage: `url("${greenGradient}")`}}
+        >
+            <div className="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-8 md:flex-row md:items-center lg:gap-8">
                 <div className="flex items-center gap-4 md:flex-1">
                     <img src={mascot} alt="" className="h-24 w-auto shrink-0 lg:h-28"/>
 
@@ -45,11 +46,11 @@ export default function Footer() {
 
                         return (
                             <li key={id}>
-                                <a href = {url} target = {isExternal ? "_blank" : undefined}
-                                    rel = {isExternal ? "noopener noreferrer" : undefined}
+                                <a href={url} target={isExternal ? "_blank" : undefined}
+                                    rel={isExternal ? "noopener noreferrer" : undefined}
                                     className="group block"                            
                                 >
-                                    <span className="flex items-center gap-2 text-sm font-bold">
+                                    <span className="flex items-center gap-2 font-bold">
                                         <img src={icon} alt="" className="h-4 w-4 object-contain"/>
                                         {label}
                                     </span>
