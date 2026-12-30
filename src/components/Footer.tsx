@@ -4,7 +4,7 @@ import EmailIcon from "../assets/Home/ui-icon-email.svg";
 import FacebookIcon from "../assets/Home/ui-icon-facebook.svg";
 import InstagramIcon from "../assets/Home/ui-icon-instagram.svg";
 import LinkedInIcon from "../assets/Home/ui-icon-linkedin.svg";
-import greenGradient from "../assets/Home/green-gradient.svg"
+import greenGradient from "../assets/About Us/green-gradient.svg"
 
 type LinkItem = {
     id: number;
@@ -25,7 +25,7 @@ const Links: LinkItem[] = [
 
 export default function Footer() {
     return(
-        <footer className="w-full bg-cover bg-bottom bg-no-repeat text-text-primary"
+        <footer className="w-full bg-size-[100%_100%] bg-no-repeat text-text-primary"
             style={{ backgroundImage: `url("${greenGradient}")`}}
         >
             <div className="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-8 md:flex-row md:items-center lg:gap-8">
@@ -40,7 +40,7 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <ul className="grid gap-x-4 gap-y-3 text-sm sm:grid-flow-col sm:grid-rows-2 md:text-xs lg:gap-x-8 lg:text-sm">
+                <ul className="grid gap-x-4 gap-y-3 text-sm min-[480px]:grid-flow-col min-[480px]:grid-rows-2 md:text-xs lg:gap-x-8 lg:text-sm">
                     {Links.map(({ id, label, name, url, icon }) => {
                         const isExternal = url.startsWith("http");
 
