@@ -4,7 +4,7 @@ import EmailIcon from "../assets/Home/ui-icon-email.svg";
 import FacebookIcon from "../assets/Home/ui-icon-facebook.svg";
 import InstagramIcon from "../assets/Home/ui-icon-instagram.svg";
 import LinkedInIcon from "../assets/Home/ui-icon-linkedin.svg";
-import greenGradient from "../assets/About Us/green-gradient.svg"
+import greenGradient from "../assets/General/green-gradient.svg";
 
 type LinkItem = {
     id: number;
@@ -25,7 +25,7 @@ const Links: LinkItem[] = [
 
 export default function Footer() {
     return(
-        <footer className="w-full bg-size-[100%_100%] bg-no-repeat text-text-primary"
+        <footer className="w-full pt-64 pb-8 bg-size-[100%_100%] bg-bottom bg-no-repeat text-text-primary"
             style={{ backgroundImage: `url("${greenGradient}")`}}
         >
             <div className="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-8 md:flex-row md:items-center lg:gap-8">
