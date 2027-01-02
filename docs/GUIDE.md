@@ -88,7 +88,18 @@ git merge staging
 npm run dev
 ```
 
----
+### 6. Useful Git Commands for Undoing mistakes
+```
+git restore <file> # Discards unsaved local edits in a single file
+git merge --abort # Cancels an in-progress merge if you hit messy conflicts
+```
+
+### 7. If npm run dev complains about a locked Vite progress on port 5173, just run
+```
+Stop-Process -Id <PID> -Force
+npm run dev
+
+```
 
 ## 🎨 Design System & Tailwind Config
 
