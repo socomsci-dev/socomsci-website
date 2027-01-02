@@ -65,7 +65,28 @@ cp .env.example .env
   git commit -m "short description of changes"
   git push -u origin your-branch-name
   ```
-- PRs require approval from at least one designated reviewer (`Chloe`, `Hans`, `Joy`, or `Neil`).
+- PRs require approval from at least one designated reviewer. It can only be merged if Chloe or Hans approve it for Staging.
+
+### 5. Useful Git Commands for Checking the Branches
+```bash
+# 1. Update local staging first
+git checkout staging
+git pull origin staging
+
+# 2. Fetch all remote branches and list them
+git fetch origin
+git branch -r # Lets you see all the branches currently on GitHub so you can choose which branch name for the next, #3, although you can skip this if you already know the branch name.
+
+# 3. Switch to the branch you want to review and pull its latest commits
+git checkout branch-name
+git pull origin branch-name
+
+# 4. (Optional) Merge latest staging into that branch to test together
+git merge staging
+
+# 5. Run the project locally
+npm run dev
+```
 
 ---
 
