@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "PC Express",
+    "logo": "",
+    "url": "",
+    "category": "industry"
+  },
+  {
+    "id": 2,
+    "name": "UP Vector",
+    "logo": "/photos/partners/community/upVector.webp",
+    "url": "https://www.facebook.com/UPVector",
+    "category": "community"
+  },
+  {
+    "id": 3,
+    "name": "UP Biology Majors Association",
+    "logo": "/photos/partners/community/upBiomas.webp",
+    "url": "https://www.facebook.com/UPBIOMAS1984/",
+    "category": "community"
+  },
+  {
+    "id": 4,
+    "name": "STAPH CPH",
+    "logo": "/photos/partners/community/staphCPH.webp",
+    "url": "https://www.facebook.com/staphupmcph",
+    "category": "community"
+  },
+  {
+    "id": 5,
+    "name": "Adamson Computer Science Society",
+    "logo": "/photos/partners/community/ACOMSS.webp",
+    "url": "https://www.facebook.com/ACOMSSofficial",
+    "category": "community"
+  },
+  {
+    "id": 6,
+    "name": "UP Mathematics Club",
+    "logo": "/photos/partners/community/upMathClub.webp",
+    "url": "https://www.facebook.com/upmathclub",
+    "category": "community"
+  },
+  {
+    "id": 7,
+    "name": "UPLB Computer Science Society",
+    "logo": "/photos/partners/community/uplbCOSS.webp",
+    "url": "https://www.facebook.com/uplbcossph",
+    "category": "community"
+  }
+]
